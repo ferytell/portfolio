@@ -2,6 +2,7 @@ import Header from "./components/Header.jsx";
 import Timeline from "./components/Timeline.jsx";
 import Projects from "./components/Projects.jsx";
 import Contact from "./components/Contact.jsx";
+import CV from "./components/CV.jsx";
 import "./App.css";
 
 export default function App() {
@@ -44,7 +45,7 @@ export default function App() {
         </section>
         <Projects />
         <Timeline />
-
+        <CV />
         <Contact />
       </main>
 

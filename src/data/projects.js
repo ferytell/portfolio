@@ -120,7 +120,8 @@ const projects = [
     id: "hangul-quiz",
     title: "Hangul Quiz",
     tags: ["React", "Language", "Korean"],
-
+    github: "https://github.com/ferytell/hangul-quiz",
+    demo: "https://ferytell.github.io/hangul-quiz",
     description: "Simple website to learn hangul character.",
     media: [
       {
@@ -134,13 +135,14 @@ const projects = [
     id: "kana-quiz",
     title: "Kana Quiz",
     tags: ["React", "Language", "Japanese"],
-
+    github: "https://github.com/ferytell/kana-quiz",
+    demo: "https://ferytell.github.io/kana-quiz",
     description: "Simple website to learn character Katakana and Hiragana.",
     media: [
       {
         src: "https://raw.githubusercontent.com/ferytell/dataKull/main/quiz-kana.PNG",
         type: "image",
-        alt: "Ubuntu Server 1",
+        alt: "Kana Quiz",
       },
     ],
   },

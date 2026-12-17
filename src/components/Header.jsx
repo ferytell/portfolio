@@ -4,6 +4,7 @@ import "./Header.css";
 const NAV_ITEMS = [
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
+  { id: "cv", label: "CV" },
   { id: "contact", label: "Contact" },
 ];
 
